@@ -1,0 +1,9 @@
+# Static site: files are served as-is from the repository root.
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "https://www.magneticfield.app/*"
+  to = "https://magneticfield.app/:splat"
+  status = 301
+  force = true

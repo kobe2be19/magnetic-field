@@ -1,0 +1,49 @@
+
+:root{--ink:#0B0B0D;--paper:#F5F5F6;--mute:#6B6B72;--line:#E2E2E6;--card:#FFFFFF}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.site{position:sticky;top:0;z-index:10;background:rgba(245,245,246,.86);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:12px;height:60px}
+header.site img{width:30px;height:30px;border-radius:7px}
+header.site .brand{font-weight:600;text-decoration:none;letter-spacing:-.2px;white-space:nowrap}
+header.site nav{margin-left:auto;display:flex;gap:22px;font-size:14px}
+header.site nav a{text-decoration:none;color:var(--mute)}header.site nav a:hover{color:var(--ink)}
+.hero{background:radial-gradient(110% 90% at 50% 0%,#2B2C31 0%,#111114 60%,#09090B 100%);color:#fff;text-align:center;padding:96px 0 0;overflow:hidden}
+.hero img.icon{width:112px;height:112px;border-radius:25px;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.hero h1{font-size:clamp(40px,7vw,76px);font-weight:300;letter-spacing:-2px;margin:28px 0 10px;line-height:1.04}
+.hero p.lede{font-size:clamp(17px,2.2vw,21px);color:#A9A9B0;max-width:640px;margin:0 auto}
+.badge{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:13px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.28);font-size:15px;color:#fff;text-decoration:none}
+.hero .shots{display:flex;gap:22px;justify-content:center;margin-top:64px;padding:0 24px}
+.hero .shots img{width:min(30vw,300px);border-radius:22px 22px 0 0;box-shadow:0 -10px 60px rgba(0,0,0,.4)}
+.hero .shots img:nth-child(2){transform:translateY(-28px)}
+section{padding:88px 0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:300;letter-spacing:-1px;margin:0 0 12px}
+.sub{color:var(--mute);max-width:640px;margin:0 0 44px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.f .k{font-size:11.5px;letter-spacing:1.4px;color:var(--mute);font-weight:600}
+.f h3{margin:10px 0 6px;font-size:19px;font-weight:600;letter-spacing:-.2px}
+.f p{margin:0;color:var(--mute);font-size:15.5px}
+.dark{background:#0E0E10;color:#fff}.dark .sub{color:#A3A3AA}
+.limits{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.limits h3{font-size:16px;margin:0 0 6px;font-weight:600}.limits p{margin:0;color:#A3A3AA;font-size:15.5px}
+.gallery{display:flex;gap:18px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.gallery img{width:240px;flex:none;border-radius:18px;scroll-snap-align:start;border:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:40px 0 56px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+footer .co{margin-left:auto}
+.doc{max-width:720px;margin:0 auto;padding:56px 24px 40px}
+.doc h1{font-size:36px;font-weight:300;letter-spacing:-1px;margin:0 0 4px}
+.doc .updated{color:var(--mute);font-size:14px;margin-bottom:32px}
+.doc h2{font-size:20px;font-weight:600;letter-spacing:-.2px;margin:36px 0 8px}
+.doc p,.doc li{font-size:16px}.doc li{margin:4px 0}
+.doc table{border-collapse:collapse;width:100%;font-size:14.5px;margin:12px 0}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid var(--line)}
+.doc .note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+@media (max-width:640px){header.site nav{gap:14px}header.site nav a:first-child{display:none}.hero .shots img:nth-child(n+3){display:none}.hero .shots img{width:42vw}}
+@media (prefers-reduced-motion:no-preference){.gallery{scroll-behavior:smooth}}
