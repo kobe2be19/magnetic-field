@@ -3,7 +3,7 @@
   publish = "."
 
 [[redirects]]
-  from = "https://www.magneticfield.app/*"
-  to = "https://magneticfield.app/:splat"
+  from = "https://www.mfspots.com/*"
+  to = "https://mfspots.com/:splat"
   status = 301
   force = true
