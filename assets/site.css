@@ -64,3 +64,10 @@ summary{cursor:pointer;font-weight:600}
 @media (max-width:760px){.two{grid-template-columns:1fr;gap:28px}}
 @media (max-width:640px){header.site nav{gap:14px}header.site nav a:first-child{display:none}header.site .brand{font-size:15px}.hero .shots img:nth-child(n+3){display:none}.hero .shots img{width:42vw}section{padding:76px 0}}
 @media (prefers-reduced-motion:no-preference){.gallery{scroll-behavior:smooth}}
+.ink{position:relative;overflow:hidden;background:linear-gradient(180deg,#2B2B30,#060607);color:#fff;border-radius:0}
+.ink .field{position:absolute;inset:0;width:100%;height:100%}
+.ink .wrap{position:relative;min-height:440px;display:flex;align-items:flex-end}
+.ink-copy{max-width:560px}.ink .eyebrow{color:#A1A1A6}.ink .sub{color:#B9B9BE;margin-bottom:0}
+.ideas{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.checks strong{font-weight:800;text-transform:uppercase;letter-spacing:.4px}
+.hero{padding-bottom:88px}
